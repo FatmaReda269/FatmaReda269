@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**FatmaReda269/FatmaReda269** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb7c5,100:8e7dbe&height=180&section=header&text=Hi%2C%20I'm%20Toma%20%F0%9F%8C%B8&fontSize=42&fontColor=ffffff" width="100%" alt="Hi, I'm Toma"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E75480&center=true&vCenter=true&width=500&lines=CSAI+Student;IT+%26+Cybersecurity;Future+Ethical+Hacker" alt="CSAI Student, IT and Cybersecurity, Future Ethical Hacker"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 👩‍💻 About Me
+
+I'm **Fatma** (call me **Toma**), a CSAI student focusing on **IT & Cybersecurity**. I love learning how systems work and how to protect them.
+
+## 📚 Currently Learning
+
+- 🔐 Cybersecurity: Ethical Hacking, SOC, Cyber Ethics
+- 🌐 Network Fundamentals
+- 🧩 Data Structures
+
+## 🛠️ Languages & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,js,git,github,linux" alt="Python, C++, HTML, JavaScript, Git, GitHub, Linux"/>
+</p>
+
+## 🎯 Hobbies
+
+🏊‍♀️ Swimming &nbsp;•&nbsp; 🏀 Basketball &nbsp;•&nbsp; 🥋 Karate &nbsp;•&nbsp; 🤾‍♀️ Handball &nbsp;•&nbsp; 🎨 Drawing &nbsp;•&nbsp; 🎮 Video Games
+
+<div align="center">
+
+<img src="./sakura.svg" width="100%" alt="Falling cherry blossom petals"/>
+
+*Thanks for visiting! 🌸*
+
+</div>
