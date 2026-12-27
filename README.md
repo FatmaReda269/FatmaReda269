@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb7c5,100:8e7dbe&height=180&section=header&text=Hi%2C%20I'm%20Toma%20%F0%9F%8C%B8&fontSize=42&fontColor=ffffff" width="100%" alt="Hi, I'm Toma"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E75480&center=true&vCenter=true&width=500&lines=Stay+curious%2C+stay+secure;Learning+one+bug+at+a+time;Welcome+to+my+little+corner" alt="Stay curious, stay secure"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E75480&center=true&vCenter=true&width=500&lines=CSAI+Student;IT+%26+Cybersecurity;Future+Ethical+Hacker" alt="CSAI Student, IT and Cybersecurity, Future Ethical Hacker"/>
 
@@ -14,8 +14,7 @@ I'm **Fatma**, can call me **Toma**.
 - 🔍 I enjoy figuring out how systems work and how to protect them
 - 🥋 Sports keep me going: karate, swimming, basketball and handball
 - 🎨 Off the keyboard, I love drawing and video games
--speaking 🇩🇪 🇪🇬 🇺🇸
-
+- 
 ## 📚 Currently Learning
 
 - 🔐 Cybersecurity: Ethical Hacking, SOC, Cyber Ethics
