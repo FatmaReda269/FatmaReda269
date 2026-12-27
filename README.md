@@ -8,9 +8,7 @@
  
 ## 👩‍💻 About Me
  
-- 🔍 Curious about how systems work, and how to protect them
-- 🛡️ Interested in ethical hacking and SOC work
-- 🥋 Off the keyboard: sports, drawing and video games
+I'm **Fatma** (call me **Toma**), a CSAI student focusing on **IT & Cybersecurity**. I love learning how systems work and how to protect them.
  
 ## 📚 Currently Learning
  
