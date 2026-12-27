@@ -12,9 +12,9 @@ I'm **Fatma** (call me **Toma**), a CSAI student focusing on **IT & Cybersecurit
  
 ## 📚 Currently Learning
  
-- 🔐 Cybersecurity: Ethical Hacking, SOC, Cyber Ethics
+- 🔐 Cybersecurity: Ethical Hacking, SOC 
 - 🌐 Network Fundamentals
-- 🧩 Data Structures
+- 🧩 Data Structures & Algorithms 
  
 ## 🛠️ Languages & Tools
  
