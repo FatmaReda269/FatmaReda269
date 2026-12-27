@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E75480&center=true&vCenter=true&width=500&lines=Stay+curious%2C+stay+secure;Learning+one+bug+at+a+time;Welcome+to+my+little+corner" alt="Stay curious, stay secure"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E75480&center=true&vCenter=true&width=500&lines=CSAI+Student;IT+%26+Cybersecurity;Future+Ethical+Hacker" alt="CSAI Student, IT and Cybersecurity, Future Ethical Hacker"/>
+<img src="./matrix.svg" width="100%" alt="Hi, I'm Toma"/>
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C832&center=true&vCenter=true&width=500&lines=CSAI+Student;IT+%26+Cybersecurity;Future+Ethical+Hacker" alt="CSAI Student, IT and Cybersecurity, Future Ethical Hacker"/>
 
 </div>
 
