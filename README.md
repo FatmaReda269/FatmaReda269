@@ -8,8 +8,13 @@
 
 ## 👩‍💻 About Me
 
-I'm **Fatma** (call me **Toma**), a CSAI student focusing on **IT & Cybersecurity**. I love learning how systems work and how to protect them.
+I'm **Fatma**, can call me **Toma**.
 
+- 🎓 CSAI student from Egypt, focusing on IT & Cybersecurity
+- 🔍 I enjoy figuring out how systems work and how to protect them
+- 🥋 Sports keep me going: karate, swimming, basketball and handball
+- 🎨 Off the keyboard, I love drawing and video games
+-speaking 🇩🇪 🇪🇬 🇺🇸
 ## 📚 Currently Learning
 
 - 🔐 Cybersecurity: Ethical Hacking, SOC, Cyber Ethics
