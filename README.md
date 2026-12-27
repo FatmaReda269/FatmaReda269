@@ -23,6 +23,15 @@ I'm **Fatma** (call me **Toma**), a CSAI student focusing on **IT & Cybersecurit
   <img src="https://img.shields.io/badge/PortSwigger-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" alt="PortSwigger"/>
   <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer"/>
 </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,js,git,github,linux" alt="Python, C++, HTML, JavaScript, Git, GitHub, Linux"/>
+</p>
+ 
+<p>
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
+  <img src="https://img.shields.io/badge/PortSwigger-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" alt="PortSwigger"/>
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer"/>
+</p>
  
 ## 🎯 Hobbies
  
